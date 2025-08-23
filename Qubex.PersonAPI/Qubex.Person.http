@@ -1,0 +1,6 @@
+@Qubex.Person_HostAddress = http://localhost:5074
+
+GET {{Qubex.Person_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
